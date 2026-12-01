@@ -40,6 +40,7 @@ Ekranlar: Onboarding · Özet · Liste · Ekle/Düzenle · Detay · Ayarlar
 ## Faz 2: Bulut ve kalite
 - Firebase: Sign in with Apple, Firestore senkron, uygulama içi hesap silme,
   gizlilik politikası ve etiketleri
+- Firebase Crashlytics (çökme raporu) + Analytics (kullanım istatistiği); iş ilanlarında sık geçiyor
 - Kategori halka grafiği
 - Kur etkisi ("Kur yüzünden bu ay ₺85 fazla")
 - Deep link (bildirim → detay)

@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Xcode: kişiye özel ayarlar (açık sekmeler, breakpoint'ler)
+xcuserdata/
+*.xcuserstate
+
+# Build çıktıları
+DerivedData/
+build/
+*.xcresult
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+
+# Gizli bilgiler
+.env
+Secrets.xcconfig
+
+# Claude Code: kişisel ayarlar
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/hooks/.swift-changed

@@ -1,6 +1,6 @@
 # SubTrack
 
-Türkiye odaklı abonelik ve fatura takipçisi (iOS). Dolar/euro abonelikleri TL'ye çevirir,
+Türkiye odaklı abonelik takipçisi (iOS). Dolar/euro abonelikleri TL'ye çevirir,
 yenilemeden ve deneme süresi bitmeden önce hatırlatır. Hedef: App Store'da gerçek bir ürün.
 
 ## Mimari

@@ -1,8 +1,9 @@
 # SubTrack yol haritası
 
 ## Güncel durum
-- **Sprint 0 (kickoff):** ürün, ekranlar, veri ve mimari kararları alındı.
-- **Sıradaki iş:** uygulama iskeleti. `Main.storyboard` kalkar, uygulama `AppCoordinator` ile açılır.
+- **Sprint 0 bitti:** kararlar alındı; uygulama `AppCoordinator` ile boş Özet ekranında açılıyor.
+- **PR review:** her dal PR'dan önce `pr-review` skill'i ile denetlenir, raporu `review/` altına yazılır.
+- **Sıradaki iş:** Sprint 1, örnek veriyle Özet listesi.
 
 ## Ürün
 SubTrack, aboneliklerine ayda kaç TL ödediğini gösterir ve para çekilmeden önce haber verir.

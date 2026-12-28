@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|mcp__.*create_pull_request.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"$CLAUDE_PROJECT_DIR/.claude/skills/pr-review/scripts/pr_review.py\"; [ ! -f \"$f\" ] || /usr/bin/python3 \"$f\" claude-hook",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"$CLAUDE_PROJECT_DIR/.claude/skills/pr-review/scripts/pr_review.py\"; [ ! -f \"$f\" ] || /usr/bin/python3 \"$f\" prompt-hook",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
